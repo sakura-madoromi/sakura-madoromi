@@ -1,0 +1,59 @@
+<svg width="880" height="236" viewBox="0 0 880 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sakura Madoromi — Face the Fear, Build the Future.">
+  <defs>
+    <radialGradient id="l-glow" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#d89aa9" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#c3b8d1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#faf9fb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="l-rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c27d8f" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#c27d8f" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="l-orbit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6e6878" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#c27d8f" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#6e6878" stop-opacity="0.05"/>
+    </linearGradient>
+    <clipPath id="l-clip">
+      <rect x="0.5" y="0.5" width="879" height="235" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#l-clip)">
+    <rect x="0.5" y="0.5" width="879" height="235" rx="8" fill="#fbfafc" stroke="#e5dfe8" stroke-width="1"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#l-glow)"/>
+
+    <!-- Subtle orbital & lunar geometry -->
+    <g transform="translate(690, 118)">
+      <circle r="102" fill="none" stroke="#8d8499" stroke-opacity="0.22" stroke-width="0.9" stroke-dasharray="2.5 6"/>
+      <ellipse rx="136" ry="38" transform="rotate(-17)" fill="none" stroke="url(#l-orbit)" stroke-width="1.1"/>
+      <ellipse rx="84" ry="24" transform="rotate(24)" fill="none" stroke="#8d8499" stroke-opacity="0.16" stroke-width="0.8"/>
+      <circle r="44" fill="none" stroke="#c27d8f" stroke-opacity="0.34" stroke-width="1"/>
+      <path d="M 18 -40 A 44 44 0 0 1 34 28 A 37 37 0 0 0 18 -40 Z" fill="#c27d8f" fill-opacity="0.15"/>
+      <circle cx="-116" cy="36" r="2.2" fill="#c27d8f" fill-opacity="0.85"/>
+      <circle cx="-116" cy="36" r="6" fill="#c27d8f" fill-opacity="0.14"/>
+      <path d="M 74 -58 L 75.5 -53.5 L 80 -52 L 75.5 -50.5 L 74 -46 L 72.5 -50.5 L 68 -52 L 72.5 -53.5 Z" fill="#8b7a8e" fill-opacity="0.52"/>
+      <circle cx="-68" cy="-64" r="1.2" fill="#8b7a8e" fill-opacity="0.38"/>
+      <circle cx="98" cy="48" r="1.1" fill="#c27d8f" fill-opacity="0.48"/>
+    </g>
+
+    <!-- Drifting sakura petals -->
+    <g fill="#c98597">
+      <path d="M 596 66 C 602 58, 612 60, 611 69 C 610 74, 602 76, 597 73 C 599 70, 598 68, 596 66 Z" fill-opacity="0.52" transform="rotate(-18 604 68)"/>
+      <path d="M 762 152 C 767 145, 775 147, 774 155 C 773 159, 767 161, 763 158 C 765 156, 764 154, 762 152 Z" fill-opacity="0.42" transform="rotate(28 768 153)"/>
+      <path d="M 654 178 C 658 173, 665 174, 664 180 C 663 183, 658 185, 655 182 Z" fill-opacity="0.32" transform="rotate(-42 659 179)"/>
+      <path d="M 526 164 C 529 160, 535 161, 534 166 C 533 169, 529 170, 527 168 Z" fill-opacity="0.24" transform="rotate(14 530 165)"/>
+    </g>
+
+    <!-- Left Editorial Typography -->
+    <text x="54" y="60" font-family="'Hiragino Mincho ProN', 'Noto Serif CJK JP', 'Songti SC', Georgia, serif" font-size="12" letter-spacing="4.5" fill="#b46f82">桜 · まどろみ</text>
+
+    <text x="52" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="400" letter-spacing="0.8" fill="#25222b">Sakura Madoromi</text>
+
+    <line x1="54" y1="133" x2="148" y2="133" stroke="url(#l-rule)" stroke-width="1.2"/>
+
+    <text x="54" y="164" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" letter-spacing="0.35" fill="#635d6e">Face the Fear, Build the Future.</text>
+
+    <text x="54" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2" fill="#9a93a6">MENGZI · YUNNAN</text>
+  </g>
+</svg>
