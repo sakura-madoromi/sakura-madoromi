@@ -10,8 +10,6 @@
 
 Quietly tinkering at the edge of systems and language — writing Rust for Linux hardware, poking at microcontrollers, and reading into AI and NLP.
 
-When I step away from the terminal, I'm usually plotting transfer orbits, building around distant stars, or listening to music a little too late at night.
-
 #### `01` · Craft & Curiosity
 
 - **Systems** — Linux internals & desktop, Rust, occasional embedded tinkering
