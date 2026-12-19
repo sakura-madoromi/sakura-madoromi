@@ -28,10 +28,10 @@ Quietly tinkering at the edge of systems and language — writing Rust for Linux
 - **National Olympiad in Informatics in Provinces (NOIP)**, 2025 — *First Prize*
 - **Certified Software Professional — Senior (CSP-S)**, 2025 — *First Prize*
 - **Certified Software Professional — Junior (CSP-J)**, 2025 — *First Prize*
-- **Large Model Competence Certification — Teenager (LMCC-T)**, National Exchange — *Level A*
+- **Large Model Competence Certification — Teenager (LMCC-T)**, National Exchange, 2026 — *Level A*
 
 </details>
 
 ---
 
-<sub>correspondence — <a href="mailto:sakuramadoromi@gmail.com">sakuramadoromi@gmail.com</a></sub>
+<sub><a href="https://madoromi.dev">madoromi.dev</a> · <a href="mailto:sakuramadoromi@gmail.com">sakuramadoromi@gmail.com</a></sub>
