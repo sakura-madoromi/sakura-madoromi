@@ -8,7 +8,7 @@
 
 > *Senior 2 at Mengzi No.1 High School, Yunnan · ex-OIer*
 
-Quietly tinkering at the edge of systems and language — writing Rust for Linux hardware, poking at microcontrollers, and reading into AI and NLP.
+Mostly building Rust system tools, Linux desktop bits, and local AI projects.
 
 #### `01` · Craft & Curiosity
 
