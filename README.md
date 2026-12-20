@@ -35,3 +35,4 @@ Mostly building Rust system tools, Linux desktop bits, and local AI projects.
 ---
 
 <sub><a href="https://madoromi.dev">madoromi.dev</a> · <a href="mailto:sakuramadoromi@gmail.com">sakuramadoromi@gmail.com</a></sub>
+<sub>Sponsor me at https://afdian.com/a/sakura-madoromi </sub>
